@@ -1,41 +1,14 @@
 # img-bi static content
-First you need to install node, bower, grunt-cli, and npm.
+First you need to install NodeJS and npm.
 
-Before running grunt.
+Before running npm:
 Modify the name, clearnet, i2p, & tor fields in the config.json to whatever value is appropriate for your local install
 
 Then you can run.
 
     npm install
-    bower install
-    grunt
 
-When running grunt if you receive an error regarding fontforge and switching engines. You can do so by modifying ``Gruntfile.js`` and adding ``engine: 'node'`` in the ``webfont`` under ``options``
-
-    webfont: {
-      icons: {
-        src: [
-          'bower_components/awesome-uni.font/src/svg/spinner.svg',
-          'bower_components/awesome-uni.font/src/svg/mail.svg',
-          'bower_components/awesome-uni.font/src/svg/key.svg',
-          'bower_components/awesome-uni.font/src/svg/github-circled.svg',
-          'bower_components/awesome-uni.font/src/svg/spinner.svg',
-          'bower_components/awesome-uni.font/src/svg/twitter.svg',
-          'bower_components/awesome-uni.font/src/svg/link.svg'
-        ],
-        dest: 'build/font',
-        destCss: 'tmp',
-        options: {
-          hashes: false,
-          syntax: 'bootstrap',
-          htmlDemo: false,
-          relativeFontPath: '../font',
-          engine: 'node'
-        }
-      }
-    }
-
-Static content will be located in the ``build`` directory after you run ``grunt`` successfully.
+Static content will be located in the ``build`` directory afterwards.
 
 # img-bi.api content
 
